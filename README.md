@@ -6,6 +6,7 @@ My daily coding journey – solving problems, learning different programming lan
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0010-regular-expression-matching](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 ## Dynamic Programming
 |  |
@@ -24,6 +25,7 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -32,4 +34,8 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
