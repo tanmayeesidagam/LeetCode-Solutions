@@ -15,4 +15,12 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
