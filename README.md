@@ -34,8 +34,13 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
