@@ -14,6 +14,7 @@ My daily coding journey – solving problems, learning different programming lan
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0010-regular-expression-matching](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
 ## Array
 |  |
@@ -23,4 +24,12 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
+## Linked List
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+## Math
+|  |
+| ------- |
+| [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 <!---LeetCode Topics End-->
