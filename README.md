@@ -21,6 +21,7 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 ## Hash Table
 |  |
 | ------- |
@@ -43,4 +44,12 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+## Binary Search
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
