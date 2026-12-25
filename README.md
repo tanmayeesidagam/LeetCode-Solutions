@@ -36,6 +36,7 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
 | [0319-bulb-switcher](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -52,4 +53,16 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
