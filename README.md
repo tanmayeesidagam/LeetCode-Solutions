@@ -24,11 +24,13 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
@@ -75,4 +77,12 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
