@@ -15,6 +15,7 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0010-regular-expression-matching](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Recursion
 |  |
 | ------- |
@@ -25,6 +26,7 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
@@ -62,6 +64,7 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -86,4 +89,16 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
