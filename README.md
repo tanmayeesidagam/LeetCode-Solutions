@@ -42,6 +42,7 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0002-add-two-numbers) |
+| [0007-reverse-integer](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0319-bulb-switcher](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0319-bulb-switcher) |
 | [0672-bulb-switcher-ii](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Sliding Window
