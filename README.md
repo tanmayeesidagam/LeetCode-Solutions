@@ -10,6 +10,7 @@ My daily coding journey – solving problems, learning different programming lan
 | [0005-longest-palindromic-substring](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0006-zigzag-conversion](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0010-regular-expression-matching) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -26,6 +27,7 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -33,6 +35,7 @@ My daily coding journey – solving problems, learning different programming lan
 | ------- |
 | [0001-two-sum](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 ## Linked List
 |  |
@@ -102,4 +105,8 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
