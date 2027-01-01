@@ -62,6 +62,7 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0278-first-bad-version](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -112,4 +113,8 @@ My daily coding journey – solving problems, learning different programming lan
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/tanmayeesidagam/LeetCode-Solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
